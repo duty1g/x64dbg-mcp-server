@@ -12,6 +12,7 @@
   <a href="https://duty1g.online"><img src="https://img.shields.io/badge/Red-Team-red" alt="Red Team"/></a>
   <a href="https://duty1g.online"><img src="https://img.shields.io/badge/Reverse%20Engineering-purple" alt="Reverse Engineering"/></a>
   <a href="https://twitter.com/duty_1g"><img src="https://img.shields.io/twitter/follow/duty_1g.svg?logo=twitter" alt="Twitter"/></a>
+  <a href="https://reversedwithai.com/tools"><img src="https://reversedwithai.com/badge.svg" alt="Listed on Reversed with AI"/></a>
 </p>
 
 <p align="center">
